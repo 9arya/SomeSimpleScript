@@ -5,7 +5,7 @@ import sys
 import string
 def main():
   a= string.ascii_letters
-  c= string.ascii_letters[::-1]
+  c= string.ascii_lowercase[::-1] + string.ascii_uppercase[::-1]
   m=""
   if len(sys.argv) < 2:
       m=(input("Message:"))
