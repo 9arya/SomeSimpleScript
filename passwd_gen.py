@@ -16,11 +16,11 @@ def main():
             LengthOfPassword += 8 
         else:
             LengthOfPassword += int(sys.argv[1])
-        mo=""
+        TemporaryResult=""
         for n in range(LengthOfPassword):
-            d=secrets.choice(string.printable)
-            mo+=d
-        FirstResult="".join(mo)
+            RandomChar=secrets.choice(string.printable)
+            TemporaryResult+=RandomChar
+        FirstResult="".join(TemporaryResult)
         SecondResult = base64.z85encode(FirstResult.encode())
         LastResult=SecondResult.decode()
         print(LastResult[0:LengthOfPassword])
