@@ -1,3 +1,6 @@
+#MIT License
+#
+#Copyright (c) 2026 9arya
 import invers_modulo
 import string
 import sys
