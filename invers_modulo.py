@@ -13,8 +13,7 @@ def main(a=None, b=None):
     while True:
       c += 1
       if (c*a)%b == 1:
-        print(c)
-        return
+        return c
   print("a mod b")
   try:
       a = int(input("a=").strip())
